@@ -9,7 +9,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Manrope:wght@400..800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;500;600;700;800&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
@@ -22,10 +22,10 @@
     </a>
     <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
     <nav class="main-nav" aria-label="Main navigation">
-      <a href="index.html" aria-current="page">The hotel</a>
-      <a href="rooms.html" >Rooms & suites</a>
+      <a href="index.html" aria-current="page">Overview</a>
+      <a href="rooms.html" >Accommodations</a>
       <a href="dining.html" >Dining</a>
-      <a href="cape-town.html" >Cape Town</a>
+      <a href="cape-town.html" >Experiences</a>
     </nav>
     <div class="header-actions"><a class="button button-dark button-small" href="availability.html">Check availability</a></div>
   </header>
@@ -35,7 +35,7 @@
     <div class="hero-shade"></div>
     <div class="hero-content">
       <span class="hero-kicker"><span class="hero-kicker-line"></span> GARDENS, CAPE TOWN</span>
-      <h1>A little more<br><em>room to arrive.</em></h1>
+      <h1>A little more<br><span class="hero-highlight">room to arrive.</span></h1>
       <p>Come for the city. Stay for the feeling of being somewhere considered, quietly comfortable and entirely your own.</p>
       <div class="hero-actions"><a class="button button-light" href="rooms.html">Explore the rooms</a><a class="text-link light-link" href="cape-town.html">Get to know the neighbourhood</a></div>
     </div>
@@ -53,6 +53,13 @@
       <button class="button button-dark search-submit" type="submit">Find a stay</button>
     </form>
   </section>
+  <section class="property-quickfacts section-pad" aria-label="At a glance">
+    <div class="quickfact"><span class="eyebrow">THE LOCATION</span><strong>Gardens</strong><small>Cape Town, South Africa</small></div>
+    <div class="quickfact"><span class="eyebrow">ACCOMMODATION</span><strong>Three room styles</strong><small>Choose the space that suits you</small></div>
+    <div class="quickfact"><span class="eyebrow">FOOD & DRINK</span><strong>The Morning Room</strong><small>All-day dining concept</small></div>
+    <div class="quickfact"><span class="eyebrow">PLAN YOUR STAY</span><strong>Compare rates</strong><small>Review sample room options</small></div>
+  </section>
+
 
   <section class="intro-section section-pad" id="hotel">
     <div class="intro-copy">
@@ -70,10 +77,11 @@
   <section class="rooms-section section-pad">
     <div class="section-heading"><div><span class="eyebrow">ROOM TO MAKE YOUR OWN</span><h2>Stay a little <em>longer.</em></h2></div><a class="button button-outline" href="rooms.html">View all rooms</a></div>
     <div class="room-preview-grid">
-      <article class="room-preview room-preview-tall"><a href="rooms.html#classic" class="room-photo-link"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1200&q=86" alt="Classic king hotel room with warm neutral decor" loading="lazy"></a><div class="room-preview-info"><div><span class="eyebrow">01 · THE ESSENTIAL</span><h3>Classic King</h3><p>Thoughtful comfort, with space to unwind.</p></div><a class="round-link" href="rooms.html#classic" aria-label="Explore Classic King">Explore</a></div></article>
-      <article class="room-preview"><a href="rooms.html#garden" class="room-photo-link"><img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=86" alt="Spacious boutique hotel suite with soft natural light" loading="lazy"></a><div class="room-preview-info"><div><span class="eyebrow">02 · A LITTLE MORE SPACE</span><h3>Garden Suite</h3><p>A generous room for slower mornings.</p></div><a class="round-link" href="rooms.html#garden" aria-label="Explore Garden Suite">Explore</a></div></article>
-      <article class="room-preview"><a href="rooms.html#terrace" class="room-photo-link"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=86" alt="Elegant terrace suite with contemporary furnishings" loading="lazy"></a><div class="room-preview-info"><div><span class="eyebrow">03 · THE SIGNATURE</span><h3>Grand Terrace</h3><p>Room to linger, with a private outdoor space.</p></div><a class="round-link" href="rooms.html#terrace" aria-label="Explore Grand Terrace">Explore</a></div></article>
+      <article class="room-preview room-preview-tall"><a href="rooms.html#classic" class="room-photo-link"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1200&q=86" alt="Classic king hotel room with warm neutral decor" loading="lazy"></a><div class="room-preview-info"><div><span class="eyebrow">01 · THE ESSENTIAL</span><h3>Classic King</h3><p>Thoughtful comfort, with space to unwind.</p><div class="room-start-rate"><strong>From R 2,850</strong><span>/ room, per night</span></div></div><a class="round-link" href="availability.html" aria-label="View Classic King rates">View rates</a></div></article>
+      <article class="room-preview"><a href="rooms.html#garden" class="room-photo-link"><img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=86" alt="Spacious boutique hotel suite with soft natural light" loading="lazy"></a><div class="room-preview-info"><div><span class="eyebrow">02 · A LITTLE MORE SPACE</span><h3>Garden Suite</h3><p>A generous room for slower mornings.</p><div class="room-start-rate"><strong>From R 3,450</strong><span>/ room, per night</span></div></div><a class="round-link" href="availability.html" aria-label="View Garden Suite rates">View rates</a></div></article>
+      <article class="room-preview"><a href="rooms.html#terrace" class="room-photo-link"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=86" alt="Elegant terrace suite with contemporary furnishings" loading="lazy"></a><div class="room-preview-info"><div><span class="eyebrow">03 · THE SIGNATURE</span><h3>Grand Terrace</h3><p>Room to linger, with a private outdoor space.</p><div class="room-start-rate"><strong>From R 4,850</strong><span>/ room, per night</span></div></div><a class="round-link" href="availability.html" aria-label="View Grand Terrace rates">View rates</a></div></article>
     </div>
+    <p class="rate-footnote">Illustrative starting rates in ZAR. Rates vary by dates, room type and selected rate plan.</p>
   </section>
 
   <section class="feature-split dining-feature">
@@ -98,7 +106,7 @@
         <a class="brand brand-footer" href="index.html"><span class="brand-wordmark"><strong>The Grand House</strong><small>GARDENS, CAPE TOWN</small></span></a>
         <p>A considered city stay, close to the places that make Cape Town feel like Cape Town.</p>
       </div>
-      <div class="footer-links"><span class="eyebrow">EXPLORE</span><a href="rooms.html">Rooms & suites</a><a href="dining.html">Dining</a><a href="cape-town.html">The neighbourhood</a></div>
+      <div class="footer-links"><span class="eyebrow">EXPLORE</span><a href="rooms.html">Accommodations</a><a href="dining.html">Dining</a><a href="cape-town.html">The neighbourhood</a></div>
       <div class="footer-links"><span class="eyebrow">PLAN YOUR STAY</span><a href="availability.html">Check availability</a><a href="index.html#contact">Contact the house</a><span class="footer-location">Gardens, Cape Town<br>South Africa</span></div>
     </div>
     <div class="footer-bottom"><span>© 2026 The Grand House · Website concept</span><span>Illustrative property, rooms, rates and availability</span><a href="#top">Back to top</a></div>

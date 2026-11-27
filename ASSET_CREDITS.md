@@ -28,3 +28,9 @@ All imagery should be replaced with licensed property photography if this concep
 - Manrope by Mikhail Sharanda, served through Google Fonts. SIL Open Font License 1.1. Used for body copy, navigation, forms and interface details.
   - https://fonts.google.com/specimen/Manrope
   - https://github.com/google/fonts/tree/main/ofl/manrope
+
+
+## Typography credits
+
+- Roboto Condensed, Google Fonts: https://fonts.google.com/specimen/Roboto+Condensed
+- Lato, Google Fonts: https://fonts.google.com/specimen/Lato

@@ -27,3 +27,8 @@ The date search, room comparison, sample rate calculations, optional extras and 
 This concept represents the P6,000 Enhanced hospitality website tier: a multi-page property presentation, richer room and dining content, and a guided booking-enquiry journey.
 
 The Grand House, property details, room descriptions, menu, prices and policies are fictional concept content.
+
+
+## Typography and interface direction
+
+The Grand House uses a clear hospitality typography system: Roboto Condensed for headlines and navigation, with Lato as a freely hosted body-text fallback for a Proxima Nova-like reading experience. Marriott's published digital guidance has referenced Swiss 721 for headlines and Proxima Nova for subheads and body. This concept borrows the typographic hierarchy, not Marriott's proprietary fonts or brand identity.
