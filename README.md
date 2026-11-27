@@ -13,6 +13,10 @@ A multi-page boutique hotel website concept set in Gardens, Cape Town.
 ## Run locally
 This is a static HTML, CSS and JavaScript website. Open `index.html` in a browser or serve this folder with any static file server.
 
+## Typography
+
+The visual identity pairs Bodoni Moda for expressive editorial headings and the house wordmark with Manrope for navigation, room information, forms and booking controls. Both are open-source Google Fonts with high-contrast display character balanced by a clear, modern interface face.
+
 ## Deploy on Vercel
 Import the repository or deploy this folder as a static site. No build command is required. Set the output directory to this folder if deploying from a monorepo.
 

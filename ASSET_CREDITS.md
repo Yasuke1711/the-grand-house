@@ -18,3 +18,13 @@ Image sources used:
 - https://images.unsplash.com/photo-1499856871958-5b9627545d1a
 
 All imagery should be replaced with licensed property photography if this concept is adapted for an actual hotel.
+
+
+## Typography credits
+
+- Bodoni Moda by Owen Earl, served through Google Fonts. SIL Open Font License 1.1. Used for the display headings and wordmark.
+  - https://fonts.google.com/specimen/Bodoni+Moda
+  - https://github.com/google/fonts/tree/main/ofl/bodonimoda
+- Manrope by Mikhail Sharanda, served through Google Fonts. SIL Open Font License 1.1. Used for body copy, navigation, forms and interface details.
+  - https://fonts.google.com/specimen/Manrope
+  - https://github.com/google/fonts/tree/main/ofl/manrope
