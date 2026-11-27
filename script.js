@@ -26,6 +26,15 @@
   const defaultArrival = addDays(new Date(), 1);
   const defaultDeparture = addDays(new Date(), 3);
 
+  // Keep the image-led pages' navigation translucent until the guest scrolls.
+  const heroHeader = $(".site-header");
+  const heroHeaderPage = ["home", "rooms", "dining", "cape"].includes(document.body.dataset.page);
+  if (heroHeader && heroHeaderPage) {
+    const syncHeader = () => heroHeader.classList.toggle("is-scrolled", window.scrollY > 48);
+    window.addEventListener("scroll", syncHeader, { passive: true });
+    syncHeader();
+  }
+
   // Mobile navigation
   const toggle = $(".nav-toggle");
   const nav = $(".main-nav");
